@@ -1,0 +1,16 @@
+print("WELCOME TO AUTOMATIC VENDING MACHINE")
+
+print("1. Tea")
+print("2. Coffee")
+print("3. Juice")
+
+choice = int(input("Enter your choice (1-3): "))
+
+if choice == 1:
+    print("Your Tea is ready ☕")
+elif choice == 2:
+    print("Your Coffee is ready ☕")
+elif choice == 3:
+    print("Your Juice is ready 🧃")
+else:
+    print("Invalid choice! Please try again.")
